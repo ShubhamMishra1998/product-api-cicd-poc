@@ -36,7 +36,7 @@ public class ProductController {
 
     @GetMapping("/name")
     public String getApplicationEnvironment() {
-        return "Blue";
+        return "Green";
     }
 
     @DeleteMapping("/{id}")
